@@ -1,0 +1,12 @@
+# Mengabaikan file hasil compile PyInstaller
+build/
+dist/
+*.spec
+
+# Mengabaikan environment dan cache Python
+__pycache__/
+*.pyc
+.env
+
+# Mengabaikan file .exe (biar cuma di-upload di menu Release)
+*.exe
